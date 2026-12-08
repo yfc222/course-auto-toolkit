@@ -275,6 +275,14 @@ python unipus/drive.py --gap 14           # 按题型分发（role-play / oral-s
 
 ---
 
+## 参考
+
+- U校园的 AES 方案（`unipus.<hex>` / `"1a2b3c4d" + k` / AES-128-ECB）与提交接口形状，
+  最初是从 [Zzj-klwgxdz/UnipusAI](https://github.com/Zzj-klwgxdz/UnipusAI)（Rust，GPL-3.0）
+  的公开实现里读出来的，这里只是用 Python 重写了一遍并补上题型分发与状态回读。
+- WE Learn 的答案内嵌方式（`data-solution`）与 `savescoinfo160928` 的 `endcaltime` 语义，
+  来自对课件前端 JS 的直接阅读，没有参考闭源实现。
+
 ## 声明
 
 两套工具都是把「课件/接口里已经给出的答案」按平台协议填回去，以及把学习会话时长跑够，
