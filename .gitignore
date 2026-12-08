@@ -1,0 +1,32 @@
+# 忽略所有运行期产物 / 凭据
+# --- 凭据（绝对不能进库）---
+config.json
+unipus_state.json
+welearn_state.json
+courses.json
+*.log
+*sig.txt
+token.txt
+gh_token.txt
+# --- 运行产物 ---
+_profile/
+__pycache__/
+*.pyc
+sco_list.json
+sco_types.json
+done.json
+durs.json
+run_result.json
+progress.json
+course_info_*.html
+_*.json
+speak_mp3/
+_media_cache/
+dump_text/
+reports/
+*.png
+*.mp3
+*.wav
+*.7z
+*.exe
+.media_cache/
